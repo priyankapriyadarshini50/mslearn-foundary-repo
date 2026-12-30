@@ -25,6 +25,7 @@ MANIFEST
 package.json
 package-lock.json
 uplevelenv/
+.foundry
 
 # Virtual environments
 venv/
@@ -46,6 +47,7 @@ labenv/
 # Environment files (keep examples, ignore actual)
 .env
 !.env.example
+/Labfiles/*/Python/.env
 
 # Jupyter Notebook
 .ipynb_checkpoints
